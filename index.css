@@ -1,0 +1,67 @@
+ /* Colour Palette
+ 606c38
+ 283618
+ fefae0
+ dda15e
+ bc6c25 */
+/* 
+ 780000
+ c1121f
+ fdf0d5
+ 003049
+ 669bbc */
+ 
+ body{
+    font-weight: bolder;
+    background-color:#606c38;
+    color: white;
+    text-align: center;
+
+ }
+ 
+ 
+ .container{
+    display: flex;
+    padding:20px; 
+    justify-content: space-around;
+    border:3px solid white;
+    background-color: #003049;
+    height: 260px;
+    width: 600px;
+    margin: 50px auto;
+    border-radius: 30px;
+ }
+ @font-face {
+    font-family: Digital-number;
+    src: url("digital-readout.medium.ttf")
+ }
+
+.score{
+    background-color: black;
+    color: #a53c3c;
+    height: 100px;
+    width: 150px;
+    font-size: 90px;
+    border-radius: 10px;
+    font-weight: 500px
+}
+
+#homeScore{
+    font-family: Digital-number,Arial, Helvetica, sans-serif
+}
+#guestScore{
+        font-family: Digital-number,Arial, Helvetica, sans-serif
+
+}
+
+.btn-style{
+    color: inherit;
+    border: 1px solid white;
+    background-color: #003049;
+    margin-top: 20px;
+    height: 25px;
+    width: 30px;
+    border-radius: 3px;
+    padding: 1px 4px;
+    margin-left: 3px;
+}

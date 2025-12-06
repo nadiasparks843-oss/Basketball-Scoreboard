@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scoreboard</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="home">
+        <h3>HOME</h3>
+        <div class="score" id="homeScore">0</div>
+        <button id="1ph-btn" onclick="add1ph()" class="btn-style">+ 1</button>
+        <button id="2ph-btn" onclick="add2ph()"class="btn-style">+ 2</button>
+        <button id="3ph-btn" onclick=" add3ph()" class="btn-style">+ 3</button>
+      </div>
+
+      <div id="guest">
+        <h3>GUEST</h3>
+        <div class="score" id="guestScore">0 </div>
+        
+        <button id="1pg-btn" onclick="add1pg()" class="btn-style">+ 1</button>
+        <button id="2pg-btn" onclick="add2pg()" class="btn-style">+ 2</button>
+        <button id="3pg-btn" onclick="add3pg()" class="btn-style">+ 3</button>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
